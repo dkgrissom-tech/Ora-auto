@@ -10667,3 +10667,12 @@
 [2026-12-29T04:59:33.992433Z] [ingest] [familybook] summary: {'drafts': 0, 'blocks': 0, 'wrote': 0, 'skipped': 0, 'invalid': 0}
 [2026-12-29T04:59:33.992461Z] [ingest] TOTAL: {'drafts': 3, 'blocks': 1, 'wrote': 0, 'skipped': 0, 'invalid': 1}
 [2026-12-29T04:59:33.992480Z] [ingest] NOTE: 1 invalid draft(s) skipped - fix and recommit
+[2026-12-29T14:00:26.929474Z] [ingest] Ingest tick — brands=['ora', 'grissom', 'familybook'] dry_run=False
+[2026-12-29T14:00:26.929853Z] [ingest] [ora] empty draft: 3am-idea-tiktok-2026-08-03.md
+[2026-12-29T14:00:26.929963Z] [ingest] [ora] empty draft: self-serve-test-2026-08-03.md
+[2026-12-29T14:00:26.930046Z] [ingest] [ora] summary: {'drafts': 2, 'blocks': 0, 'wrote': 0, 'skipped': 0, 'invalid': 0}
+[2026-12-29T14:00:26.930622Z] [ingest] [grissom] SKIP: instagram/pinterest requires image path
+[2026-12-29T14:00:26.930712Z] [ingest] [grissom] summary: {'drafts': 1, 'blocks': 1, 'wrote': 0, 'skipped': 0, 'invalid': 1}
+[2026-12-29T14:00:26.930851Z] [ingest] [familybook] summary: {'drafts': 0, 'blocks': 0, 'wrote': 0, 'skipped': 0, 'invalid': 0}
+[2026-12-29T14:00:26.930923Z] [ingest] TOTAL: {'drafts': 3, 'blocks': 1, 'wrote': 0, 'skipped': 0, 'invalid': 1}
+[2026-12-29T14:00:26.930988Z] [ingest] NOTE: 1 invalid draft(s) skipped - fix and recommit
